@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 ## High-throughput occupational exposure modeling ##
 
 Code to support: Minucci et al. 2023. A Data-Driven Approach to Estimating Occupational Inhalation Exposure Using Workplace Compliance Data. Environmental Science and Technology. https://doi.org/10.1021/acs.est.2c08234
